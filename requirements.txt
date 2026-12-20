@@ -1,4 +1,0 @@
-python-telegram-bot[job-queue]>=21.6,<22
-pytesseract>=0.3.10
-Pillow>=10.0
-tzdata
